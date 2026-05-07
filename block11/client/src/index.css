@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #FAF7F2;
+  --color-primary: #003333;
+  --color-primary-container: #0A4B4B;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #58605d;
+  --color-secondary-container: #d9e1de;
+  --color-tertiary: #4e2000;
+  --color-cta: #D4763A;
+  --color-cta-hover: #c06830;
+  --color-surface-low: #f6f3ee;
+  --color-surface-container: #f0ede9;
+  --color-surface-highest: #e5e2dd;
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #44483e;
+  --color-outline: #74796d;
+  --color-outline-variant: #c4c8b9;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-success: #2e7d32;
+  --color-success-container: #e8f5e9;
+  --color-pending: #f57f17;
+  --color-pending-container: #fff8e1;
+  --font-family-sans: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FAF7F2;
+  color: #1b1c1a;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+.material-symbols-outlined.filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Elegant scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4c8b9;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #74796d;
+}
+
+/* Focus visible styles */
+:focus-visible {
+  outline: 2px solid #0A4B4B;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Transitions */
+a, button {
+  transition: all 0.2s ease;
+}
+
+/* Selection */
+::selection {
+  background: #0A4B4B;
+  color: white;
+}
